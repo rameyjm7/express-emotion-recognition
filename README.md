@@ -1,7 +1,7 @@
 # Fluent but Unfeeling: The Emotional Blind Spots of Language Models
 #### Bangzhao Shu*, Isha Joshi*, Melissa Karnaze, Anh C. Pham, Ishita Kakkar, Sindhu Kothe, Arpine Hovasapian, Mai ElSherief
 
-![Framework Figure](figures/CrownJewel.jpg)
+<img src="figures/CrownJewel.jpg" alt="Framework Figure" width="50%"/>
 
 ## Abstract
 The versatility of Large Language Models (LLMs) in natural language understanding has made them increasingly popular in mental health research. \textcolor{black}{While many studies explore LLMs' capabilities in emotion prediction, a critical gap remains in evaluating whether LLMs align with human emotions at a fine-grained level. Existing research typically focuses on classifying emotions into predefined, limited categories, overlooking more nuanced expressions. To address this gap, we introduce EXPRESS, a benchmark dataset curated from Reddit communities featuring 251 fine-grained, self-disclosed emotion labels. Our comprehensive evaluation framework examines predicted emotion terms and decomposes them into eight basic emotions using established emotion theories, enabling a fine-grained comparison. Systematic testing of prevalent LLMs under various prompt settings reveals that accurately predicting emotions that align with human self-disclosed emotions remains challenging. Qualitative analysis further shows that while certain LLMs generate emotion terms consistent with emotion theories and definitions, they often fail to capture contextual cues as effectively as human self-disclosures. These findings highlight the limitations of LLMs in fine-grained emotion alignment and offer insights for future research aimed at enhancing their contextual understanding.
@@ -25,6 +25,7 @@ The versatility of Large Language Models (LLMs) in natural language understandin
 │   ├── evaluation/                     <- Scripts for result evaluation
 │       ├── result-cleaning.py          <- Script to format model results
 │       ├── result-evaluation.py        <- Script to evaluate model results
-│
+├── figures/                    <- figures I use in README.me
+│   ├── CrownJewel.jpg                  <- CrownJewel
 └── README.md
 ```
