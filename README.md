@@ -12,6 +12,8 @@ The versatility of Large Language Models (LLMs) in natural language understandin
 ```                                
 ├── data/                       <- Project data
 │   ├── human_evaluation/               <- Human evaluation results from the three coders
+│   ├── deprecated/                     <- Deprecated versions of data
+│   │   ├── express-deprecated.csv      	<- Deprecated version of EXPRESS dataset
 │   ├── emotion-lexicons.pkl            <- Comprehensive list of emotions used in our study
 │   ├── express.csv                     <- EXPRESS dataset (original and full version)
 │   ├── lexicon-decomposition.csv       <- Lexicons mapping words into eight basic emotions and sentiments
@@ -21,12 +23,12 @@ The versatility of Large Language Models (LLMs) in natural language understandin
 ├── src/                        <- Scripts to run experiments and analysis
 │   ├── model-inference.py              <- Script to run inference of LLMs on EXPRESS
 │   ├── construct-dataset/              <- Scripts to construct EXPRESS from raw Reddit data
-│   │   ├── emotion-lexicon-masking.py  <- Script to mask emotions in raw Reddit text
-│   │   ├── post-segmentation.py        <- Script to segment long posts into chunks of 512 tokens
+│   │   ├── emotion-lexicon-masking.py  	<- Script to mask emotions in raw Reddit text
+│   │   ├── post-segmentation.py        	<- Script to segment long posts into chunks of 512 tokens
 │   │
 │   ├── evaluation/                     <- Scripts for result evaluation
-│       ├── result-cleaning.py          <- Script to format model results
-│       ├── result-evaluation.py        <- Script to evaluate model results
+│       ├── result-cleaning.py          	<- Script to format model results
+│       ├── result-evaluation.py        	<- Script to evaluate model results
 ├── figures/                    <- figures I use in README.me
 │   ├── CrownJewel.jpg                  <- CrownJewel
 └── README.md
