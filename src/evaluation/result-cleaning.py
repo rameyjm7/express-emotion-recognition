@@ -47,6 +47,11 @@ def main():
     parser = argparse.ArgumentParser(description="Clean and validate masked prediction outputs.")
     parser.add_argument("--input", required=True, help="Path to input CSV file.")
     parser.add_argument("--output", help="Optional path to save cleaned CSV. Defaults to input path.")
+    parser.add_argument(
+        "--cot",
+        action="store_true",
+        help="Reserved compatibility flag; currently unused in cleaning logic.",
+    )
     args = parser.parse_args()
 
     file_path = args.input
